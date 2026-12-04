@@ -1,0 +1,132 @@
+{
+ "id": "w150",
+ "repo": "genjimonogatariemaki",
+ "repository": "https://github.com/boku-kai/genjimonogatariemaki",
+ "title": "源氏物語絵巻 (詞書)",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1685003",
+   "title": "源氏物語絵巻",
+   "year": 1936,
+   "source": "https://dl.ndl.go.jp/pid/1685003",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1685003/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1685003/images/007.jpg",
+     "thumb": "ndl/1685003/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1685003/R0000007",
+     "width": 6960,
+     "height": 4770,
+     "rect": [
+      1492,
+      1319,
+      4184,
+      2052
+     ]
+    },
+    {
+     "file": "ndl/1685003/images/009.jpg",
+     "thumb": "ndl/1685003/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1685003/R0000009",
+     "width": 6960,
+     "height": 4770,
+     "rect": [
+      1414,
+      1327,
+      4367,
+      2061
+     ]
+    },
+    {
+     "file": "ndl/1685003/images/012.jpg",
+     "thumb": "ndl/1685003/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1685003/R0000012",
+     "width": 6960,
+     "height": 4770,
+     "rect": [
+      1397,
+      1319,
+      4393,
+      2061
+     ]
+    },
+    {
+     "file": "ndl/1685003/images/016.jpg",
+     "thumb": "ndl/1685003/thumbs/016.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/1685003/R0000016",
+     "width": 6960,
+     "height": 4770,
+     "rect": [
+      1345,
+      1336,
+      4332,
+      2061
+     ]
+    },
+    {
+     "file": "ndl/1685003/images/019.jpg",
+     "thumb": "ndl/1685003/thumbs/019.jpg",
+     "frame": 19,
+     "original": "https://dl.ndl.go.jp/api/iiif/1685003/R0000019",
+     "width": 6960,
+     "height": 4770,
+     "rect": [
+      1240,
+      1353,
+      4488,
+      2061
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/121.jpg",
+     "thumb": "ndl/1017892/thumbs/121.jpg",
+     "frame": 121,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000121",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      616,
+      552,
+      1216,
+      1360
+     ],
+     "rotate": -90
+    }
+   ]
+  }
+ ],
+ "card": {
+  "file": "card.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Genji_Emaki_Kashiwagi_Ms.png",
+  "license": "Public domain",
+  "artist": "",
+  "credit": "Wikimedia Commons (1930 年の刊行物の口絵)"
+ }
+}
